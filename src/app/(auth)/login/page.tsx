@@ -5,7 +5,7 @@ const login = () => {
         <div>
             <p className='text-red-600'>Ovi + Payel</p>
             <p>I Love You payel </p>
-            <p>ami tmk vaki basi</p>
+            <p>ami tmk valo basi</p>
         </div>
     );
 };
